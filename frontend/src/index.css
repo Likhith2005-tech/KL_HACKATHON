@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0a0a0a;
+  color: #ffffff;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom scrollbar styling for spooky theme */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #39FF14;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2dd10f;
+}
+
+/* Glow effect utility */
+.glow-green {
+  text-shadow: 0 0 10px #39FF14, 0 0 20px #39FF14, 0 0 30px #39FF14;
+}
+
+.glow-blue {
+  text-shadow: 0 0 10px #00D9FF, 0 0 20px #00D9FF, 0 0 30px #00D9FF;
+}
+
+.glow-purple {
+  text-shadow: 0 0 10px #B026FF, 0 0 20px #B026FF, 0 0 30px #B026FF;
+}
+
+/* Box glow effect */
+.box-glow-green {
+  box-shadow: 0 0 10px rgba(57, 255, 20, 0.3), 0 0 20px rgba(57, 255, 20, 0.2);
+}
+
+.box-glow-blue {
+  box-shadow: 0 0 10px rgba(0, 217, 255, 0.3), 0 0 20px rgba(0, 217, 255, 0.2);
+}
+
+/* Splash Screen Enhancements */
+.text-glow {
+    text-shadow: 0 0 5px rgba(0, 255, 136, 0.8), 0 0 10px rgba(0, 255, 136, 0.5)
+}
+.text-glow-intense {
+    text-shadow: 0 0 5px rgba(0, 255, 136, 0.8), 0 0 10px rgba(0, 255, 136, 0.5), 0 0 20px rgba(0, 255, 136, 0.3)
+}
+.text-glow-white {
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.8), 0 0 15px rgba(255, 255, 255, 0.3)
+}
+.box-glow {
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.4), inset 0 0 20px rgba(0, 255, 136, 0.1), 0 0 5px rgba(0, 255, 136, 0.8);
+    border-color: #0f8
+}
+.box-glow:hover {
+    box-shadow: 0 0 30px rgba(0, 255, 136, 0.6), inset 0 0 30px rgba(0, 255, 136, 0.3), 0 0 10px #0f8
+}
+.circuit-lines {
+    background-image: radial-gradient(circle at 2px 2px, rgba(0, 255, 136, 0.15) 1px, transparent 0), linear-gradient(0deg, transparent 49%, rgba(0, 255, 136, 0.08) 50%, transparent 51%), linear-gradient(90deg, transparent 49%, rgba(0, 255, 136, 0.08) 50%, transparent 51%);
+    background-size: 30px 30px, 60px 60px, 60px 60px;
+    mask-image: radial-gradient(circle at center, black 40%, transparent 85%)
+}
+.stitch-pattern {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuB5dIS_jzxkbMb9aW3G6RZCGY4o8joShw6tkHGacb9MUfW3Kh4zjlA3aUuDu_uhGN4ZcJx07qHLCGrz_UVzGXOS9K0YA2RyF8xqkBcw7ZXPVvQYjmWeqn3dJXI6VlbR9JKcqMi1HQf2BjRy7oj5c6NRK7QvJg6In0VIpafxs8uFwWymgi14C3BB7o8ugZwNaw4UOOVGXwAEmW1aII4G2Kz26xy0oK7HZnO07bwcZsIer7Aj9X8MKI92OO0GbGOgOviocdbEDozXob_4);
+    opacity: 0.3
+}
+.crt-overlay::before {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    right: 0;
+    background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    z-index: 2;
+    background-size: 100% 2px, 3px 100%;
+    pointer-events: none
+}
